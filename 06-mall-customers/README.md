@@ -6,6 +6,4 @@ Five customer segments by income and spending. They are tighter than clusters in
 
 ![Mall customers](figures/segments.png)
 
-First version: [K-Means_MallCustomers](https://github.com/PiyushPapaya/K-Means_MallCustomers)
-
 [← Insurance costs](../05-insurance-costs/) · [All notebooks](../README.md) · [California housing →](../07-california-housing/)

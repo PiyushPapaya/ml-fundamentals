@@ -6,6 +6,4 @@ Adding the interaction between smoking and a BMI of 30 or more lifts R² from 0.
 
 ![Insurance costs](figures/before-after.png)
 
-First version: [XGBRegressor_MedicalCostPersonalDatasets](https://github.com/PiyushPapaya/XGBRegressor_MedicalCostPersonalDatasets)
-
 [← Breast cancer cells](../04-breast-cancer/) · [All notebooks](../README.md) · [Mall customers →](../06-mall-customers/)

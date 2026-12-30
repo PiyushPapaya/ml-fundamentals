@@ -6,6 +6,4 @@ Four study habits explain about 82% of the variance in exam scores. The chart sh
 
 ![Student scores](figures/split-lottery.png)
 
-First version: [LinearRegression_StudentAcademicPerformace](https://github.com/PiyushPapaya/LinearRegression_StudentAcademicPerformace)
-
 [All notebooks](../README.md) · [Diabetes screening →](../02-diabetes/)

@@ -6,6 +6,4 @@ A logistic regression reaches 77% accuracy and misses 44% of the women with diab
 
 ![Diabetes screening](figures/threshold.png)
 
-First version: [LogisticRegression_PimaIndiansDiabates](https://github.com/PiyushPapaya/LogisticRegression_PimaIndiansDiabates)
-
 [← Student scores](../01-student-scores/) · [All notebooks](../README.md) · [House prices →](../03-house-prices/)
