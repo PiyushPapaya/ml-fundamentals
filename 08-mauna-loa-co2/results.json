@@ -1,0 +1,16 @@
+{
+  "published": {
+    "evaluation": "none"
+  },
+  "revised": {
+    "rmse_10_years": 0.45193853443697907,
+    "rmse_25_years": 1.9361968080718182,
+    "last_error": 4.709007053171945
+  },
+  "sarima": {
+    "rmse_25_years": 9.396756790472006
+  },
+  "tenth_order": {
+    "rmse_25_years": 2653.266659924975
+  }
+}

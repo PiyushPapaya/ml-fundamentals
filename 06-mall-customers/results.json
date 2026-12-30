@@ -1,0 +1,19 @@
+{
+  "published": {
+    "silhouette": 0.471,
+    "k": 4
+  },
+  "published_rerun": {
+    "silhouette": 0.42515579927948705
+  },
+  "revised": {
+    "silhouette": 0.5546571631111091,
+    "k": 5,
+    "noise_max": 0.45638806625576417,
+    "agreement": 0.9726645828205426
+  },
+  "with_age": {
+    "silhouette": 0.42742814991580175,
+    "k": 6
+  }
+}

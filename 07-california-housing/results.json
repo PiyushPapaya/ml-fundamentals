@@ -1,0 +1,17 @@
+{
+  "published": {
+    "r2": 0.7036,
+    "median_abs_error": 26099,
+    "training_rows": 3096
+  },
+  "network_by_size": {
+    "r2_3096": 0.7361944050860663,
+    "r2_17544": 0.7928374703572648
+  },
+  "revised": {
+    "network_random": 0.7973820280480343,
+    "network_regions": 0.6097615569393949,
+    "boosting_random": 0.8499666663001376,
+    "boosting_regions": 0.671049819694318
+  }
+}

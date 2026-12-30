@@ -1,0 +1,23 @@
+{
+  "published": {
+    "aic": 2164.5168654290246,
+    "evaluation": "none"
+  },
+  "backtest_rmse_4_quarters": {
+    "Last value": 3.476084660386625,
+    "Average growth": 1.9125095947847324,
+    "AR(2) on growth": 1.842090044555214,
+    "Seasonal ARIMA": 1.939345907983443
+  },
+  "backtest_rmse_8_quarters": {
+    "Last value": 6.500478965904715,
+    "Average growth": 3.3105306830416743,
+    "AR(2) on growth": 3.2349288040547814,
+    "Seasonal ARIMA": 3.3306629064835875
+  },
+  "after_six_years": {
+    "Average growth": 4.914783925570521,
+    "AR(2) on growth": 4.443017766618418,
+    "Seasonal ARIMA": -4.8952743524451
+  }
+}
